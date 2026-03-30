@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background_login"
+    android:importantForAutofill="no"
+    tools:context=".AddSachActivity">
+
+    <!-- Tiêu đề -->
+    <TextView
+        android:id="@+id/tvTieuDeAddSach"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Thêm sách mới"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="44dp"/>
+
+    <!-- AppCompatEditText + IME phù hợp để gõ tiếng Việt (tránh lỗi tổ hợp / văng chữ) -->
+    <androidx.appcompat.widget.AppCompatEditText
+        android:id="@+id/edTenSach"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:minHeight="60dp"
+        android:layout_marginTop="24dp"
+        android:layout_marginStart="32dp"
+        android:layout_marginEnd="32dp"
+        android:paddingStart="14dp"
+        android:paddingEnd="14dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="12dp"
+        android:background="@drawable/khung_o_nhap"
+        android:gravity="center_vertical|start"
+        android:hint="Tên sách"
+        android:importantForAutofill="no"
+        android:inputType="text|textCapSentences|textMultiLine"
+        android:imeOptions="actionNext|flagNoExtractUi"
+        android:maxLines="4"
+        android:scrollbars="vertical"
+        android:textLocale="vi-VN"
+        app:layout_constraintTop_toBottomOf="@id/tvTieuDeAddSach"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- EditText Giá thuê -->
+    <androidx.appcompat.widget.AppCompatEditText
+        android:id="@+id/edGiaThue"
+        android:layout_width="0dp"
+        android:layout_height="60dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginStart="32dp"
+        android:layout_marginEnd="32dp"
+        android:paddingStart="14dp"
+        android:paddingEnd="14dp"
+        android:background="@drawable/khung_o_nhap"
+        android:gravity="center_vertical|start"
+        android:hint="Giá thuê"
+        android:importantForAutofill="no"
+        android:inputType="numberDecimal"
+        android:imeOptions="actionDone|flagNoExtractUi"
+        app:layout_constraintTop_toBottomOf="@id/edTenSach"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <androidx.appcompat.widget.AppCompatEditText
+        android:id="@+id/edSoLuongTong"
+        android:layout_width="0dp"
+        android:layout_height="60dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginStart="32dp"
+        android:layout_marginEnd="32dp"
+        android:paddingStart="14dp"
+        android:paddingEnd="14dp"
+        android:background="@drawable/khung_o_nhap"
+        android:gravity="center_vertical|start"
+        android:hint="Số lượng tổng"
+        android:importantForAutofill="no"
+        android:inputType="number"
+        app:layout_constraintTop_toBottomOf="@id/edGiaThue"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Nút Lưu -->
+    <Button
+        android:id="@+id/btnSave"
+        android:layout_width="203dp"
+        android:layout_height="63dp"
+        android:layout_marginTop="40dp"
+        android:text="Lưu"
+        app:layout_constraintTop_toBottomOf="@id/edSoLuongTong"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

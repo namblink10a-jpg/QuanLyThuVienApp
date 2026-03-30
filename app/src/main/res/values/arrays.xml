@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="security_questions">
+        <item>Tên con vật đầu tiên bạn nuôi?</item>
+        <item>Trường cấp 1 của bạn tên là gì?</item>
+        <item>Thần tượng của bạn là ai?</item>
+    </string-array>
+</resources>
+

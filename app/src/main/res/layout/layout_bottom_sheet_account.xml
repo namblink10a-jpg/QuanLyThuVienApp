@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:id="@+id/tvThuThu"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Thủ thư: "
+        android:textColor="#212121"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/btnDangXuat"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/khung_o_nhap"
+        android:drawableStart="@android:drawable/ic_lock_power_off"
+        android:paddingStart="14dp"
+        android:paddingEnd="14dp"
+        android:text="Đăng xuất"
+        android:textColor="#D32F2F"
+        android:textStyle="bold"
+        app:backgroundTint="@android:color/transparent" />
+
+</LinearLayout>
+
